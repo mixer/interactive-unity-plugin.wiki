@@ -1,11 +1,11 @@
 This article demonstrates how to connect to the Beam service and receive input when the audience presses a button.
 
-1. Download the Beam SDK from the Unity Asset Store: https://www.assetstore.unity3d.com/#!/content/88585.
-2. In the Import Unity Package dialog, click Import.
+1. Download the Beam SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
+2. In the Import Unity Package dialog, click **Import**.
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
 
-3. This will create a Beam folder in your Unity project.
+3. This creates a Beam folder in your Unity project.
 4. Go to **Beam** > **Prefabs**, and drag the BeamManager prefab into your scene.
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
