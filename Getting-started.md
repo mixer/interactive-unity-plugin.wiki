@@ -26,7 +26,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 10. Drop the button on the grid
 11. Click **Save**
-12. Go to the **Code** tab
+12. Go to the **Code** tab at the top of the **Interactive Studio Editor** 
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
 
@@ -47,7 +47,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 20. Click the **Save project information** button
 21. Create a new **GameObject** in the hierarchy window
 22. Create a new script and name it HelloBeam.cs
-23. Open the script and add the following call to Beam.GoInteractive() to the **Start** function
+23. Open the HelloBeam.cs script and add the following call to Beam.GoInteractive() to the **Start** function
 
 ```
 void Start() {
@@ -57,7 +57,7 @@ void Start() {
 
 Beam.GoInteractive() is the API method to connect to the Beam service.
 
-24. Within the script's **Update** method, add a call to receive input from the button you've created in step 8.
+24. Within the script's **Update** method, add a call to receive input from the button you've created in step 8
 
 ```
 void Update() {
@@ -67,8 +67,8 @@ void Update() {
 }
 ```
 
-25. Click on the **Play** button in the Unity editor.
-26. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
-27. Open a web browser and go to your Beam channel: http://beam.pro/<your channel name>.
-28. Click on the **Give Health** button.
-29. If you have the Unity console open, you'll see "Player health increased." printed on the console.
+25. To test your set up, click on the **Play** button in the Unity editor
+26. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go)
+27. Open a web browser and go to your Beam channel: http://beam.pro/<your channel name>
+28. Click on the **Give Health** button
+29. If you have the Unity console open, you'll see "Player health increased." printed on the console
