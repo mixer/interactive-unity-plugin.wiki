@@ -32,7 +32,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 13. Copy the **Project Version ID** to your clipboard
 14. Open the **Beam** menu and select **Open Beam Editor**
-15. Paste the **Version ID** from step 8 into the **Version ID** field in the **Beam Editor**
+15. Paste the **Version ID** from the earlier step into the **Version ID** field of the **Beam Editor**
 16. Click the following link from the **Code** tab to go to the **Developer Lab**
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
