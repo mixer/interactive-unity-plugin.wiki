@@ -1,3 +1,72 @@
 1. Download the Beam SDK from the Unity Asset Store: https://www.assetstore.unity3d.com/#!/content/88585.
 2. In the Import Unity Package dialog, click Import.
-![](documentation/media/images/getting-started-import-unity-package.png)
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
+
+3. This will create a Beam folder in your Unity project.
+4. Go to **Beam** > **Prefabs**, and drag the BeamManager prefab into your scene.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
+
+We recommend making it the 1st element in your scene.
+
+5. Open the **Beam** menu and select **Interactive Studio**.
+6. Create a new project. Name it "HelloWorld". Click **Save**.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-new-project.png)
+
+7. Click the **Build ** tab at the top.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
+
+8. Add a new scene called "default". Next, add a new control. Make sure the control type is set to button (this is the default). Use the name "GiveHealth". This is the string you will reference in your game code.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
+
+9. Drop the button on the grid.
+10. Click **Save**.
+11. Go to the **Code** tab.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
+
+12. Copy the **Project Version ID** to your clipboard.
+13. Open the **Beam** menu and select **Open Beam Editor**.
+14. Paste the **Version ID** from step 8 into the **Version ID** field in the **Beam Editor**.
+15. Click the following link from the **Code** tab to go to the **Developer Lab**.
+
+![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
+
+16. Click the **Manage OAuth** button to enter the OAuth Clients page.
+17. Create a new OAuth client with the following information:
+* Name: MyOAuthClient
+* Website: http://beam.pro
+* Hosts: *.beam.pro
+
+18. Next, go to Unity and copy and past the **OAuth Client ID** into the **OAuth Client ID** field in the Beam Editor.
+19. Click the **Save project information** button.
+20. Create a new GameObject in the hierarchy window.
+21. Create a new script called HelloBeam.cs.
+22. Open, the script and add the following call to Beam.GoInteractive() to the Start function.
+
+```
+void Start() {
+    Beam.GoInteractive();
+}
+```
+
+23. This will tell the SDK to connect to the Beam service.
+24. Within the script's Update method, add a call to receive input from the button you created in step 8.
+
+```
+void Update() {
+   if (Beam.GetButton("GiveHealth")) {
+       Debug.Log("Player health increased.");
+   }
+}
+```
+
+27. Press play in the Unity editor.
+28. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
+29. In your browser, go to your beam channel: http://beam.pro/<your channel name>.
+30. Press the Give Health button.
+31. If you have the Unity console open you will see it print "Player health increased."
