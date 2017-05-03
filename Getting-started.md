@@ -13,7 +13,7 @@ This article demonstrates how to connect to the Beam service and receive input w
 We recommend making it the 1st element in your scene.
 
 5. Open the **Beam** menu and select **Interactive Studio**.
-6. Create a new project. Name it "HelloWorld". Click **Save**.
+6. Create a new project and name it "HelloWorld". Then click **Save**.
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-new-project.png)
 
