@@ -19,7 +19,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
 
-8. Add a new scene called "default". 
+8. Add a new scene called "default"
 9. Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in the game code
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
@@ -47,7 +47,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 20. Click the **Save project information** button
 21. Create a new **GameObject** in the hierarchy window
 22. Create a new script and name it HelloBeam.cs
-23. Open the HelloBeam.cs script and add the following call to Beam.GoInteractive() to the **Start** function
+23. Open the HelloBeam.cs script. Add Beam.GoInteractive() to the **Start** function as shown below. Beam.GoInteractive() is the API method to connect to the Beam service
 
 ```
 void Start() {
@@ -55,9 +55,7 @@ void Start() {
 }
 ```
 
-Beam.GoInteractive() is the API method to connect to the Beam service.
-
-24. Within the script's **Update** method, add a call to receive input from the button you've created in step 8
+24. Go to the **Update** function and add a call to receive input from the "GiveHealth" button you've created earlier
 
 ```
 void Update() {
