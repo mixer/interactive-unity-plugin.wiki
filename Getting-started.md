@@ -19,34 +19,35 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
 
-8. Add a new scene called "default". Next, add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in the game code
+8. Add a new scene called "default". 
+9. Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in the game code
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
 
-9. Drop the button on the grid
-10. Click **Save**
-11. Go to the **Code** tab
+10. Drop the button on the grid
+11. Click **Save**
+12. Go to the **Code** tab
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
 
-12. Copy the **Project Version ID** to your clipboard
-13. Open the **Beam** menu and select **Open Beam Editor**
-14. Paste the **Version ID** from step 8 into the **Version ID** field in the **Beam Editor**
-15. Click the following link from the **Code** tab to go to the **Developer Lab**
+13. Copy the **Project Version ID** to your clipboard
+14. Open the **Beam** menu and select **Open Beam Editor**
+15. Paste the **Version ID** from step 8 into the **Version ID** field in the **Beam Editor**
+16. Click the following link from the **Code** tab to go to the **Developer Lab**
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
 
-16. Click the **Manage OAuth** button to enter the OAuth Clients page
-17. Create a new OAuth client with the following information:
+17. Click the **Manage OAuth** button to enter the OAuth Clients page
+18. Create a new OAuth client with the following information:
 * Name: MyOAuthClient
 * Website: http://beam.pro
 * Hosts: *.beam.pro
 
-18. Next, go to Unity and copy and past the **OAuth Client ID** into the **OAuth Client ID** field in the Beam Editor
-19. Click the **Save project information** button
-20. Create a new **GameObject** in the hierarchy window
-21. Create a new script and name it HelloBeam.cs
-22. Open the script and add the following call to Beam.GoInteractive() to the **Start** function
+19. Next, go to Unity and copy and past the **OAuth Client ID** into the **OAuth Client ID** field in the Beam Editor
+20. Click the **Save project information** button
+21. Create a new **GameObject** in the hierarchy window
+22. Create a new script and name it HelloBeam.cs
+23. Open the script and add the following call to Beam.GoInteractive() to the **Start** function
 
 ```
 void Start() {
@@ -55,7 +56,8 @@ void Start() {
 ```
 
 Beam.GoInteractive() is the API method to connect to the Beam service.
-23. Within the script's **Update** method, add a call to receive input from the button you've created in step 8.
+
+24. Within the script's **Update** method, add a call to receive input from the button you've created in step 8.
 
 ```
 void Update() {
@@ -65,8 +67,8 @@ void Update() {
 }
 ```
 
-24. Click on the **Play** button in the Unity editor.
-25. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
-26. Open a web browser and go to your Beam channel: http://beam.pro/<your channel name>.
-27. Click on the **Give Health** button.
-28. If you have the Unity console open, you'll see "Player health increased." printed on the console.
+25. Click on the **Play** button in the Unity editor.
+26. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
+27. Open a web browser and go to your Beam channel: http://beam.pro/<your channel name>.
+28. Click on the **Give Health** button.
+29. If you have the Unity console open, you'll see "Player health increased." printed on the console.
