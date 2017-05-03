@@ -1,4 +1,4 @@
-This article demonstrates how to connect to the Beam service and receive input when the audience presses a button.
+This article explains how to create a Beam interactive game project in Unity. A Beam Interactive game enables viewers to directly control the environment in and around streamers' broadcasts by interacting with the UI controls displayed.
 
 1. Download the Beam SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
 2. In the Import Unity Package dialog, click **Import**.
@@ -6,11 +6,11 @@ This article demonstrates how to connect to the Beam service and receive input w
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
 
 3. This creates a Beam folder in your Unity project.
-4. Go to **Beam** > **Prefabs**, and drag the BeamManager prefab into your scene.
+4. Go to **Beam** > **Prefabs**, and drag the **BeamManager** prefab into your scene.
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
 
-We recommend making it the 1st element in your scene.
+We recommend making it the first element in your scene.
 
 5. Open the **Beam** menu and select **Interactive Studio**.
 6. Create a new project and name it "HelloWorld". Then click **Save**.
@@ -46,9 +46,9 @@ We recommend making it the 1st element in your scene.
 
 18. Next, go to Unity and copy and past the **OAuth Client ID** into the **OAuth Client ID** field in the Beam Editor.
 19. Click the **Save project information** button.
-20. Create a new GameObject in the hierarchy window.
+20. Create a new **GameObject** in the hierarchy window.
 21. Create a new script called HelloBeam.cs.
-22. Open, the script and add the following call to Beam.GoInteractive() to the Start function.
+22. Open the script and add the following call to Beam.GoInteractive() to the Start function.
 
 ```
 void Start() {
@@ -56,8 +56,8 @@ void Start() {
 }
 ```
 
-23. This will tell the SDK to connect to the Beam service.
-24. Within the script's Update method, add a call to receive input from the button you created in step 8.
+Beam.GoInteractive() is the API method to connect to the Beam service.
+23. Within the script's Update method, add a call to receive input from the button you've created in step 8.
 
 ```
 void Update() {
@@ -67,8 +67,8 @@ void Update() {
 }
 ```
 
-27. Press play in the Unity editor.
-28. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
-29. In your browser, go to your beam channel: http://beam.pro/<your channel name>.
-30. Press the Give Health button.
-31. If you have the Unity console open you will see it print "Player health increased."
+24. Click on the **Play** button in the Unity editor.
+25. Follow the instructions and enter the displayed code at [http://beam.pro/go](http://beam.pro/go).
+26. Open a web browser and go to your Beam channel, http://beam.pro/<your channel name>.
+27. Click on the **Give Health** button.
+28. If you have the Unity console open, you'll see "Player health increased." printed on the console.
