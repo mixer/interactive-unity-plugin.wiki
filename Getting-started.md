@@ -37,16 +37,16 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
 
-17. In Developer Lab, click the **Manage OAuth** button to go to the OAuth Clients page.
+17. In Developer Lab, click on the **Manage OAuth** button to go to the OAuth Clients page.
 18. On the OAuth Clients page, create a new OAuth client with the following information:
 * Name: MyOAuthClient
 * Website: http://beam.pro
 * Hosts: *.beam.pro
-19. Copy the **OAuth Client ID** of the newly created client
-20. Go back to the Unity editor, go to the Beam tab and open the Beam Editor. Paste the **OAuth Client ID** into the **OAuth Client ID** field.
-21. Click the **Save project information** button.
-22. Create a new **GameObject** in the hierarchy window.
-23. Create a new script and name it HelloBeam.cs.
+19. Copy the **OAuth Client ID** of the newly created client.
+20. Go back to the Unity editor and open the Beam Editor. Paste the **OAuth Client ID** into the **OAuth Client ID** field.
+21. Click on the **Save project information** button to save the settings.
+22. Go back to your scene in Unity and create a new empty **GameObject** in the hierarchy window.
+23. Click on the newly created **GameObject** and then click on the **Add Component** button. Add a new C# script and name it HelloBeam.cs.
 24. Open the newly created HelloBeam.cs script. Add **Beam.GoInteractive()** to the **Start** function as shown below. **Beam.GoInteractive** is the API method to connect to the Beam service.
 
 ```
