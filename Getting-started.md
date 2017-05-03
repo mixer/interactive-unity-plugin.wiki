@@ -1,3 +1,5 @@
+This article demonstrates how to connect to the Beam service and receive input when the audience presses a button.
+
 1. Download the Beam SDK from the Unity Asset Store: https://www.assetstore.unity3d.com/#!/content/88585.
 2. In the Import Unity Package dialog, click Import.
 
