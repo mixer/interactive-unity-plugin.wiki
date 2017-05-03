@@ -1,33 +1,31 @@
 This article explains how to create a Beam interactive game project in Unity. A Beam Interactive game enables viewers to directly control the environment in and around streamers' broadcasts by interacting with the UI controls displayed.
 
-1. Download the Beam SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
-2. To import the Beam SDK, open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below.
+1. Download the Beam SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585)
+2. To import the Beam SDK, open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
 
-3. The import process creates a Beam folder under **Assets** in your Unity project.
-4. Go to **Beam** > **Prefabs**, and drag the **BeamManager** prefab into your scene.
+3. If the import process is successful, a Beam folder is created under **Assets** folder in your Unity project
+4. Go to **Beam** > **Prefabs**, and drag the **BeamManager** prefab into your scene. We recommend making it as your first element in the scene
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
 
-We recommend making it as your first element in the scene.
-
-5. Open the **Beam** menu and select **Interactive Studio**.
-6. Create a new project and name it "HelloWorld". Then click **Save**.
+5. Open the **Beam** menu and select **Interactive Studio**
+6. Create a new project and name it "HelloWorld". Then click **Save**
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-new-project.png)
 
-7. Click the **Build ** tab at the top.
+7. Click the **Build** tab at the top of the **Interactive Studio Editor**
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
 
-8. Add a new scene called "default". Next, add a new control. Make sure the control type is set to button (this is the default). Use the name "GiveHealth". This is the string you will reference in your game code.
+8. Add a new scene called "default". Next, add a new control. Make sure the control type is set to button (this is the default). Use the name "GiveHealth". This is the string you will reference in your game code
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
 
-9. Drop the button on the grid.
-10. Click **Save**.
-11. Go to the **Code** tab.
+9. Drop the button on the grid
+10. Click **Save**
+11. Go to the **Code** tab
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
 
