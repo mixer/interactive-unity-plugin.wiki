@@ -3,7 +3,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 ## Import Beam SDK into Unity
 
 * Download the Beam SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
-* To import the Beam SDK, open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below:
+* Open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below:
 
 ![](https://github.com/WatchBeam/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
 
