@@ -9,7 +9,7 @@ This article explains how to create a Beam interactive game project in Unity. A 
 
 * If the import process is successful, a Beam folder will be created under the **Assets** folder in your Unity project.
 
-## Create your first Beam Interactive scene in Unity
+## Create your first Beam Interactive scene
 
 * In the Unity editor, go to **Beam** > **Prefabs**, and drag the **BeamManager** prefab into your scene. We recommend that this prefab be the first asset you add into the scene.
 
