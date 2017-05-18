@@ -32,6 +32,13 @@ error CS1703: An assembly `Newtonsoft.Json' with the same identity has already b
 ```
 This means there are two copies of the DLL. The Beam SDK uses Newtonsoft.Json and WebSocketSharp.dll. If there are duplicate DLL reference errors, you can select one of the DLLs and in the inspector exclude all platforms so that only one version of the DLL is included.
 
+**eTag mismatch**  
+If you see an error like the following: 
+```
+{"id":7,"type":"reply","error":{"code":4005,"message":"Etag mismatch","path":"<value>"}}
+```
+Please create a new issue on this GitHub repo. Etags are managed by the service and the SDK so if there is a mismatch it is most likely not a bug in your code. Also make sure to download the latest beam.unitypackage from the releases section in this repo.
+
 **Advanced troubleshooting**   
 For advanced troubleshooting, you can turn on verbose logging. This can be done in the Beam Editor, in the **Advanced** section. You can view the Beam editor by going to the Unity menu **Beam** > **Open Beam Editor**.
 
