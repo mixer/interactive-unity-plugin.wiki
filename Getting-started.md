@@ -58,7 +58,7 @@ This article explains how to use the plugin to create an interactive game projec
 
 * Go back to your scene in Unity and create a new empty **GameObject** in the hierarchy window.
 * Click on the newly created **GameObject** and then click on the **Add Component** button. Add a new C# script and name it HelloMixer.cs.
-* Open the newly created HelloMixer.cs script. Add **MixerInteracive.GoInteractive()** to the **Start** function as shown below. **MixerInteractive.GoInteractive** is the API method to connect to the interactivity service.
+* Open the newly created HelloMixer.cs script. Add **MixerInteractive.GoInteractive()** to the **Start** function as shown below. **MixerInteractive.GoInteractive** is the API method to connect to the interactivity service.
 
 ```
 void Start() {
