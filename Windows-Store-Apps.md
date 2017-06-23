@@ -10,3 +10,6 @@ If you don't already have the internetClient capability you will need to add it.
 3. Click the Player Settings... button.
 4. Expand the Publishing Settings.
 5. Scroll to the bottom and check the InternetClient checkbox.
+
+**The first user is assumed to be the broadcaster**
+The SDK will always pick the first signed in user to authenticate with the Mixer service. If this is an issue for your game, open an issue and we can address it.
