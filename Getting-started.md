@@ -24,7 +24,6 @@ This article explains how to use the plugin to create an interactive game projec
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
 
-* Add a new scene called "default".
 * Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in the game code.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
