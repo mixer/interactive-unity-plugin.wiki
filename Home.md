@@ -11,5 +11,5 @@ A useful guide for common errors and how to fix them.
 [Troubleshooting guide](https://github.com/mixer/interactive-unity-plugin/wiki/Troubleshooting-guide)
 
 **Known Issues**   
-A list of known issues with the latest version of the Beam SDK.   
+A list of known issues with the latest version of the Mixer SDK.   
 [Known issues](https://github.com/mixer/interactive-unity-plugin/wiki/Known-Issues)
