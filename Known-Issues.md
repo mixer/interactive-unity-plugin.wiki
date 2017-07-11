@@ -1,8 +1,3 @@
-**Only supports the PC build target**   
-At this time, the Unity SDK only supports the PC build target. It does not yet support Xbox, Windows Store or the other build targets.
-
-The SDK also does not support Unity on Mac. Development using Unity on Mac may work, but has not been tested.
-
 **Interactive Studio UI doesn’t update**   
 You may see rare cases where Interactive Studio appears to be connected, but shouldn’t be or vice versa. When in doubt, refresh the browser and the state will be fixed.
 
