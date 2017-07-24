@@ -11,7 +11,7 @@ If you want to connect to the interactivity service, you need to enter your OAut
 Also make sure the code that is calling MixerInteractive.GoInteractive is getting called.
 
 **Mixer code dialog won’t disappear or your game is not receiving input messages**   
-Unity pauses automatically when focus is not on the editor. To fix this, you can go to the Mixer Editor and click the "Run in background" button. You can get to the Mixer Editor by going to the Beam menu and selecting Mixer Editor.
+Unity pauses automatically when focus is not on the editor. To fix this, you can go to the Mixer Editor and click the "Run in background" button. You can get to the Mixer Editor by going to the Mixer menu and selecting Mixer Editor.
 
 **Channel page looks connected, but the SDK is not connected**   
 If you are still connected to your channel page in between pressing play and pause in the Unity editor, sometimes the UI does not update and it will look like you are connected when you are not or vice versa. If this happens, refresh the browser.
@@ -30,17 +30,17 @@ If you see a build errors like:
 ```
 error CS1703: An assembly `Newtonsoft.Json' with the same identity has already been imported. Consider removing one of the references
 ```
-This means there are two copies of the DLL. The Beam SDK uses Newtonsoft.Json and WebSocketSharp.dll. If there are duplicate DLL reference errors, you can select one of the DLLs and in the inspector exclude all platforms so that only one version of the DLL is included.
+This means there are two copies of the DLL. The Mixer SDK uses Newtonsoft.Json and WebSocketSharp.dll. If there are duplicate DLL reference errors, you can select one of the DLLs and in the inspector exclude all platforms so that only one version of the DLL is included.
 
 **eTag mismatch**  
 If you see an error like the following: 
 ```
 {"id":7,"type":"reply","error":{"code":4005,"message":"Etag mismatch","path":"<value>"}}
 ```
-Please create a new issue on this GitHub repo. Etags are managed by the service and the SDK so if there is a mismatch it is most likely not a bug in your code. Also make sure to download the latest beam.unitypackage from the releases section in this repo.
+Please create a new issue on this GitHub repo. Etags are managed by the service and the SDK so if there is a mismatch it is most likely not a bug in your code. Also make sure to download the latest mixer.unitypackage from the releases section in this repo.
 
 **Advanced troubleshooting**   
-For advanced troubleshooting, you can turn on verbose logging. This can be done in the Beam Editor, in the **Advanced** section. You can view the Beam editor by going to the Unity menu **Mixer** > **Open Mixer Editor**.
+For advanced troubleshooting, you can turn on verbose logging. This can be done in the Mixer Editor, in the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**.
 
 **Other issues**   
 If you find issues, you can report them on the Git repo: [https://github.com/mixer/interactive-unity-plugin/issues](https://github.com/mixer/interactive-unity-plugin/issues)
