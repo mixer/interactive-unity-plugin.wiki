@@ -14,7 +14,7 @@ Also make sure the code that is calling MixerInteractive.GoInteractive is gettin
 Unity pauses automatically when focus is not on the editor. To fix this, you can go to the Mixer Editor and click the "Run in background" button. You can get to the Mixer Editor by going to the Mixer menu and selecting Mixer Editor.
 
 **Channel page looks connected, but the SDK is not connected**   
-If you are still connected to your channel page in between pressing play and pause in the Unity editor, sometimes the UI does not update and it will look like you are connected when you are not or vice versa. If this happens, refresh the browser.
+If you are still connected to your channel page in between pressing play and pause in the Unity editor, the UI will appear as thought you are connected. This is because the SDK will not immediately disconnect after exiting play mode in the editor. It will eventually disconnect. If you want it to disconnect immediately, you need to call MixerInteractive.StopInteractive() from your game.
 
 **Connected elsewhere**   
 If you get a message about being connected from another client, close Unity and your browser and try again.
