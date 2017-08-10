@@ -82,3 +82,7 @@ void Update() {
 * Open a web browser and go to your Mixer channel: http://mixer.com/<your channel name>.
 * Click on the "GiveHealth" button.
 * If you have the Unity console open, you'll see "Player health increased." printed on the console.
+
+## Next Steps
+
+There are example scenes that demonstrate each feature under MixerInteractive\Examples. Each scene has an instructions.txt file next to the scene. You can follow the instructions in the file to learn about the feature.
