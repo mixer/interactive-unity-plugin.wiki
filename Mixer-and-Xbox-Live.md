@@ -1,0 +1,38 @@
+This page is meant to provide useful information to those working with Mixer and Xbox Live.
+
+### Using Xbox Test accounts with Mixer
+To test with accounts from your sandbox, you can add this query parameter: “sandbox=<your sandbox here>” to the URL. For instance: https://mixer.com/?sandbox=xdks.1
+
+This will allow you to log into Mixer with your Xbox Live test accounts.
+
+### Duplicate DLL issues
+If you are using the Unity plugin for Xbox Live, you will have issues with duplicate DLLs. 
+
+The error will look like this for the Editor:
+
+```   
+error CS1703: An assembly `Newtonsoft.Json' with the same identity has already been imported. Consider removing one of the references
+Assets/MixerInteractive/Source/DLLs/Win32/Newtonsoft.Json.dll (Location of the symbol related to previous error)
+Assets/Xbox Live/Libs/Unity/Newtonsoft.Json.dll (Location of the symbol related to previous error)
+
+Compilation failed: 1 error(s), 0 warnings
+```   
+
+If you build for UWP, you will get this error:
+
+```    
+Plugin 'Newtonsoft.Json.dll' is used from several locations:
+ Assets/Xbox Live/Libs/UWP/Newtonsoft.Json.dll would be copied to <PluginPath>/Newtonsoft.Json.dll
+ Assets/MixerInteractive/Source/DLLs/UWP/Newtonsoft.Json.dll would be copied to <PluginPath>/Newtonsoft.Json.dll
+Please fix plugin settings and try again.
+
+UnityEditor.Modules.DefaultPluginImporterExtension:CheckFileCollisions(String)
+UnityEditorInternal.PluginsHelper:CheckFileCollisions(BuildTarget) (at C:/buildslave/unity/build/Editor/Mono/Plugins/PluginsHelper.cs:25)
+UnityEditor.HostView:OnGUI()
+```    
+
+The simplest way to solve this problem is to disable the duplicate DLLs from the Xbox Live Plugin. Here's how to do that:
+1. Go to Assets/Xbox Live/Libs/Unity and select Newtonsoft.Json.dll.
+2. In the inspector, uncheck the checkbox for **Editor** and click Apply. You want to make sure none of the boxes are checked. This will disable the duplicated dll.
+3. Go to Assets/Xbox Live/Libs/UWP and select Newtonsoft.Json.dll.
+4. In the inspector, uncheck the checkboxes for **Standalone** and **WSAPlayer** and click **Apply**. You want to make sure none of the boxes are checked. This will disable the duplicated dll.
