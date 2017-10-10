@@ -5,6 +5,11 @@ To test with accounts from your sandbox, you can add this query parameter: “sa
 
 This will allow you to log into Mixer with your Xbox Live test accounts.
 
+To log in:
+1. Click the Login button in the upper, right.
+2. In the dialog, click the **Log in with your Microsoft account** button.
+3. This will show a second dialog where you can enter your credentials for your Xbox Live test account.
+
 ### Duplicate DLL issues
 If you are using the Unity plugin for Xbox Live, you will have issues with duplicate DLLs. 
 
