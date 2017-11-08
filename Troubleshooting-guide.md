@@ -39,6 +39,21 @@ If you see an error like the following:
 ```
 Please create a new issue on this GitHub repo. Etags are managed by the service and the SDK so if there is a mismatch it is most likely not a bug in your code. Also make sure to download the latest mixer.unitypackage from the releases section in this repo.
 
+**Switching Mixer accounts for a Desktop build and don't have the Unity editor**   
+For desktop builds, let's say you have entered a short code for one user, but now you want to use a different user. If you are on a computer with the Unity editor, you can go to the Mixer Editor, the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**. There is a button labeled **Clear saved login information**. Clicking this button will clear the login information for the previous user.
+
+If you are on a different computer that doesn't have the Unity editor, you can achieve the same effect by:
+1. Open the start menu
+2. Type “cmd”
+3. Open the “Command Prompt” program
+4. Type this in the command prompt: reg delete HKEY_CURRENT_USER\Software\MixerInteractive\Configuration
+5. At the confirmation prompt, type: yes
+6. Press enter
+7. You can verify it’s deleted by typing: reg query HKEY_CURRENT_USER\Software\MixerInteractive\Configuration
+
+If it’s removed, then you will see the text: ERROR: The system was unable to find the specified registry key or value.
+
+
 **Advanced troubleshooting**   
 For advanced troubleshooting, you can turn on verbose logging. This can be done in the Mixer Editor, in the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**.
 
