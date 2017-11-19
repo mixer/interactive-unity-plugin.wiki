@@ -1,20 +1,5 @@
 This article explains how to use the plugin to create an interactive game project in Unity. An interactive game enables viewers to directly control the environment in and around streamers' broadcasts by interacting with the UI controls displayed.
 
-## Import Mixer SDK into Unity
-
-* Download the Mixer SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
-* Open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below:
-
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
-
-* If the import process is successful, a MixerInteractive folder will be created under the **Assets** folder in your Unity project.
-
-## Create your first Mixer Interactive scene
-
-* In the Unity editor, go to **Mixer** > **Prefabs**, and drag the **InteractivityManager** prefab into your scene. We recommend that this prefab be the first asset you add into the scene.
-
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
-
 * Open the **Mixer** menu and select **Interactive Studio**.
 * Create a new project and name it "HelloWorld". Then click **Save**.
 
@@ -30,6 +15,21 @@ This article explains how to use the plugin to create an interactive game projec
 
 * Drop the button on the grid.
 * Click **Save**.
+
+## Import Mixer SDK into Unity
+
+* Download the Mixer SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
+* Open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below:
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-import-unity-package.png)
+
+* If the import process is successful, a MixerInteractive folder will be created under the **Assets** folder in your Unity project.
+
+## Create your first Mixer Interactive scene
+
+* In the Unity editor, go to **Mixer** > **Prefabs**, and drag the **InteractivityManager** prefab into your scene. We recommend that this prefab be the first asset you add into the scene.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-locate-prefab.png)
 
 ## Link your game to the Mixer service
 
