@@ -91,7 +91,7 @@ There are example scenes that demonstrate each feature under MixerInteractive\Ex
 If you are shipping an Xbox One game, we encourage you to take the following steps.
 
 ### Share Codes
-If you want to share a build of your game with others. For example, you want to give a demo of your Mixer integration to a publisher, we recommend using share codes. Learn how to use share codes [here](https://github.com/mixer/interactive-unity-plugin/wiki/Using-Share-Codes)
+If you want to share a build of your game with others. For example, you want to give a demo of your Mixer integration to a publisher, we recommend using share codes. Learn how to use share codes [here](https://github.com/mixer/interactive-unity-plugin/wiki/Using-Share-Codes)    
 
 ### Test streams
 If you are shipping your game on Xbox One and want to test your Mixer integration without others seeing your game, you can use the test streams feature. To get access to Test Streams, send an email with to mixerdevinfo@microsoft.com with the following information:
