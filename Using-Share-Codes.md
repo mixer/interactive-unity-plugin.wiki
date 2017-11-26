@@ -15,6 +15,6 @@ The second, "Anyone with the versionId and code can play", option generates a sh
 1. Open the Interactive Editor in Unity.
 2. Expand the Advanced section.
 3. Paste your share code in the text box and click the save button.
-[](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-share-code.png)
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-share-code.png)
 
 You can read about the other ways to share your project [here](https://dev.mixer.com/reference/interactive/index.html#sharing-your-project).
