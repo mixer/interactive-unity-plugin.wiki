@@ -10,6 +10,8 @@ To log in:
 2. In the dialog, click the **Log in with your Microsoft account** button.
 3. This will show a second dialog where you can enter your credentials for your Xbox Live test account.
 
+If you encounter this error message "There was an error logging you in: Content isolation not authorized." make sure you are not logged into Mixer in another tab or browser with a non-sandbox account. The easiest way to get around this is to open an in-private browser session.
+
 ### Duplicate DLL issues
 If you are using the Unity plugin for Xbox Live, you will have issues with duplicate DLLs. 
 
