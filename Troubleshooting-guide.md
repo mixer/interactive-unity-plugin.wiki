@@ -1,3 +1,4 @@
+# General Issues
 **Compile errors when importing the Mixer SDK**   
 You may see errors like:
 ```
@@ -53,7 +54,7 @@ If you are on a different computer that doesn't have the Unity editor, you can a
 
 If it’s removed, then you will see the text: ERROR: The system was unable to find the specified registry key or value.
 
-***Troubleshooting Xbox One***       
+# Troubleshooting Xbox One       
 **Make sure you are signed in**    
 Mixer requires a user to be signed in to Xbox Live. If a user is not signed in, the SDK will not be able to connect to Mixer.
 
