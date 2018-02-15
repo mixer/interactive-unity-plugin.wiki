@@ -53,6 +53,21 @@ If you are on a different computer that doesn't have the Unity editor, you can a
 
 If it’s removed, then you will see the text: ERROR: The system was unable to find the specified registry key or value.
 
+**Troubleshooting Xbox One**   
+**Make sure you are signed in** 
+Mixer requires a user to be signed in to Xbox Live. If a user is not signed in, the SDK will not be able to connect to Mixer.
+
+**Make sure the signed in account has access to the project** 
+The signed in account must have access to the project. The easiest way to do this is using [share codes](https://github.com/mixer/interactive-unity-plugin/wiki/Using-Share-Codes) (then you don't have to worry about matching accounts).
+
+**Don't use Fiddler** 
+Fiddler causes parts of the Xbox One operating system to not function correctly. You may get errors unrelated to the Mixer plugin or your code if it is enabled.
+
+**Make sure your channel is disconnected** 
+There are operating system behavior where Mixer may still think you are connected to your channel, even though your game is terminated. The only way to ensure you are not connected to your channel, is to go to your channel on the Mixer website and verify it says you are "offline". The most sure way to do this is to reboot the Xbox One console and wait roughly 15 seconds.
+
+**Using the debugger** 
+There is a known issue with Unity, debugging and native code. Mixer uses native code for Xbox One support. Unfortunately, threads will intermittently freeze which can cause errors unrelated to your code or the Mixer SDK. That is not to say don't use the debugger, but if you do happen to run into a Mixer issue that only repros while you are in the debugger this could be the cause.
 
 **Advanced troubleshooting**   
 For advanced troubleshooting, you can turn on verbose logging. This can be done in the Mixer Editor, in the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**.
