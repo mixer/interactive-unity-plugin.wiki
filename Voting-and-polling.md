@@ -7,3 +7,45 @@ A better solution could be dynamic scene creation. This feature allows you to cr
 1. Use the MixerInteractive.SendInteractiveMessage API to send the "updateScenes" message. This message takes the ID of the scene you want to update, the list of controls, and their properties. You can find the format for that message in the [Protocol](https://dev.mixer.com/reference/interactive/protocol/protocol.pdf) document.
 
 2. If you want to, you can also listen for replies from the service that your scene update was successful by registering an event handler with the MixerInteractive.OnInteractiveMessageEvent event handler.
+
+The following is an example of creating a button dynamically in code:
+
+            string message =
+            "{" +
+            "    \"type\": \"method\"," +
+            "    \"id\": 123," +
+            "    \"method\": \"createControls\"," +
+            "    \"params\": {" +
+            "        \"sceneID\": \"default\"," +
+            "        \"controls\": [{" +
+            "        \"kind\": \"button\"," +
+            "        \"controlID\": \"myAwesomeButton\"," +
+            "        \"position\": [" +
+            "          {" +
+            "            \"size\": \"small\"," +
+            "            \"x\": 10," +
+            "            \"y\": 17," +
+            "            \"width\": 13," +
+            "            \"height\": 4" +
+            "          }," +
+            "          {" +
+            "            \"size\": \"medium\"," +
+            "            \"x\": 15," +
+            "            \"y\": 9," +
+            "            \"width\": 15," +
+            "            \"height\": 4" +
+            "          }," +
+            "          {" +
+            "            \"size\": \"large\"," +
+            "            \"x\": 27," +
+            "            \"y\": 5," +
+            "            \"width\": 20," +
+            "            \"height\": 8" +
+            "          }" +
+            "        ]," +
+            "        \"text\": \"Hello World!\"," +
+            "        \"cost\": 1" +
+            "      }]" +
+            "    }" +
+            "}";
+            MixerInteractive.SendInteractiveMessage(message);
