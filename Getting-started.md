@@ -18,6 +18,8 @@ This article explains how to use the plugin to create an interactive game projec
 
 ## Import Mixer SDK into Unity
 
+Note: You can skip this section if you have imported the mixer.unitypackage from the [releases](https://github.com/mixer/interactive-unity-plugin/releases) section in this repo.
+
 * Download the Mixer SDK from the [Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/88585).
 * Open the Unity Editor and select: **Assets** > **Import Package** > **Custom Package**. Locate your downloaded SDK package, select the package, and click **Open**. Leave all the files checked and click **Import** as shown in the screenshot below:
 
