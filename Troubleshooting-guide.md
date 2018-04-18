@@ -70,6 +70,11 @@ There are operating system behavior where Mixer may still think you are connecte
 **Using the debugger**     
 There is a known issue with Unity, debugging and native code. Mixer uses native code for Xbox One support. Unfortunately, threads will intermittently freeze which can cause errors unrelated to your code or the Mixer SDK. That is not to say don't use the debugger, but if you do happen to run into a Mixer issue that only repros while you are in the debugger this could be the cause.
 
+**Can't broadcast from Xbox One**     
+If you cannot broadcast from Xbox One, make sure:
+* You are signed in.
+* Your game has a Title ID and Service Configuration that you have access to.
+
 **Advanced troubleshooting**       
 For advanced troubleshooting, you can turn on verbose logging. This can be done in the Mixer Editor, in the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**.
 
