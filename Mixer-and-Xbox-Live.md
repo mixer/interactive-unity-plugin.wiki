@@ -47,7 +47,9 @@ The simplest way to solve this problem is to disable the duplicate DLLs from the
 4. In the inspector, uncheck the checkboxes for **Standalone** and **WSAPlayer** and click **Apply**. You want to make sure none of the boxes are checked. This will disable the duplicated dll.
 
 ### Broadcasting from your DevKit
-Note that you don't need to broadcast to test interactive. If you're broadcasting from your DevKit you'll be automatically placed in Test Stream mode.
+Note that you don't need to broadcast to test interactive. Interactive controls and video are two independent features. But you can broadcast if you want.
+
+If you're broadcasting from your DevKit you'll be automatically placed in Test Stream mode. You want to make sure that your game has a Title ID and Service Configuration ID. If it doesn't, broadcasting won't work.
 
 
 ### Certification    
