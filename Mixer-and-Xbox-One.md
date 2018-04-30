@@ -14,6 +14,16 @@ To log in:
 
 If you encounter this error message "There was an error logging you in: Content isolation not authorized." make sure you are not logged into Mixer in another tab or browser with a non-sandbox account. The easiest way to get around this is to open an in-private browser session.
 
+### Handling multiple users    
+On Xbox One, there might be more than one signed in user. The SDK will get the "current user" (Windows::Xbox::ApplicationModel::Core::CoreApplicationContext::CurrentUser). This will be correct most of the time, but not all the time. In order to be 100% accurate, the SDK allows you to set the Token to use when authenticating. The code would look like:
+
+```
+#if UNITY_XBOXONE && !UNITY_EDITOR
+        MixerInteractive.Token = <token, the value you get from GetTokenAndSignatureAsync API>;
+#endif
+        MixerInteractive.GoInteractive();
+```
+
 ### Duplicate DLL issues
 If you are using the Unity plugin for Xbox Live, you will have issues with duplicate DLLs. 
 
