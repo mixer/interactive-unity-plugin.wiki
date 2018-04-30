@@ -14,7 +14,9 @@ To log in:
 
 If you encounter this error message "There was an error logging you in: Content isolation not authorized." make sure you are not logged into Mixer in another tab or browser with a non-sandbox account. The easiest way to get around this is to open an in-private browser session.
 
-### Handling multiple users    
+### Handling multiple users  
+**Note**: the following functionality will be available in the next SDK release in approximately the 2nd week of May   
+       
 On Xbox One, there might be more than one signed in user. The SDK will get the "current user" (Windows::Xbox::ApplicationModel::Core::CoreApplicationContext::CurrentUser). This will be correct most of the time, but not all the time. In order to be 100% accurate, the SDK allows you to set the Token to use when authenticating. The code would look like:
 
 ```
