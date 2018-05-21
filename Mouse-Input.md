@@ -2,18 +2,18 @@ The mouse input control allows you to receive over video mouse events.
 
 ### Mouse Click
 If you want to get click events, you can write something such as the following:
-`        if (MixerInteractive.GetMouseButton())
+```        if (MixerInteractive.GetMouseButton())
         {
             if (Physics.Raycast(Camera.main.ScreenPointToRay(MixerInteractive.MousePosition), out hit, 100))
             {
                 target = hit.point;
             }
         }
-`
+```
 
 ### Mouse Move 
 If you want to get mouse move events, you can write something such as the following: 
-`       float step = speed * Time.deltaTime;
+```       float step = speed * Time.deltaTime;
         transform.position = Vector3.MoveTowards(transform.position, target, step);
         RaycastHit hit;
 
@@ -21,10 +21,10 @@ If you want to get mouse move events, you can write something such as the follow
         {
             target = hit.point;
         }
-`
+```
 
 Alternatively, you can listen directly to the coordinates change event like so:
-`MixerInteractive.OnInteractiveCoordinatesChangedEvent += MixerInteractive_OnInteractiveCoordinatesChangedEvent;
+```MixerInteractive.OnInteractiveCoordinatesChangedEvent += MixerInteractive_OnInteractiveCoordinatesChangedEvent;
 ...
 
     private void MixerInteractive_OnInteractiveCoordinatesChangedEvent(object sender, Microsoft.Mixer.InteractiveCoordinatesChangedEventArgs e)
@@ -37,4 +37,4 @@ Alternatively, you can listen directly to the coordinates change event like so:
             Debug.Log("HitPoint " + hit);
         }
     }
-`
+```
