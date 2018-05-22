@@ -1,5 +1,22 @@
 The mouse input control allows you to receive over video mouse events.
 
+### Creating your control in Studio
+Add a mouse control to your project (note, you can only create one per project).
+
+![Select a mouse control](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/select_mouse_control.png)
+
+Next, adjust the settings to support your needs.  There are two adjustable properties: 
+
+**Send Move Events**
+*`mousedown` (default) - this will only send mouse move events during a mousedown event
+* `always` - mouse move events are sent on hover and during mousedown
+* `never` - never send mouse move events.  You will still receive click events.
+
+**Move Throttle**
+You can also adjust mouse move event throttling.  The `moveThrottle` duration, given in milliseconds, will throttle movement events sent to the game client.  The default is 50ms.
+
+![Mouse control properties](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/mouse_control_properties.png)
+
 ### Mouse Click
 If you want to get click events, you can write something such as the following:
 ```        
