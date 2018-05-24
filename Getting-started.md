@@ -46,7 +46,7 @@ Note: You can skip this section if you have imported the mixer.unitypackage from
 
 * Paste the **Version ID** from the earlier step into the **Version ID** field of the Mixer Editor.
 
-![](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/interactive_edit.png)
+![](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/unity_interactive_edit.png)
 
 * Go back to the **Code** tab at the top of the **Interactive Studio Editor** and click on the go to **Developer Lab** link.
 
