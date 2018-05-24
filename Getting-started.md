@@ -1,6 +1,6 @@
 This article explains how to use the plugin to create an interactive game project in Unity. An interactive game enables viewers to directly control the environment in and around streamers' broadcasts by interacting with the UI controls displayed.
 
-* Open the **Mixer** menu and select **Interactive Studio**.
+* Open the **Mixer** menu and select **[Interactive Studio](https://mixer.com/lab/interactive)**.
 * Create a new project and name it "HelloWorld". Then click **Save**.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-new-project.png)
@@ -40,8 +40,14 @@ Note: You can skip this section if you have imported the mixer.unitypackage from
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-code-tag.png)
 
 * Copy the **Project Version ID** to your clipboard.
-* Open the **Mixer** menu and select **Open Mixer Editor**.
+* In Unity, open the **Mixer** menu and select **Open Mixer Editor**.
+
+![](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/mixer_unity_menu.png)
+
 * Paste the **Version ID** from the earlier step into the **Version ID** field of the Mixer Editor.
+
+![](https://raw.githubusercontent.com/mixer/interactive-unity-plugin/master/documentation/media/images/interactive_edit.png)
+
 * Go back to the **Code** tab at the top of the **Interactive Studio Editor** and click on the go to **Developer Lab** link.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-get-client-id-value.png)
