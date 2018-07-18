@@ -33,13 +33,6 @@ error CS1703: An assembly `Newtonsoft.Json' with the same identity has already b
 ```
 This means there are two copies of the DLL. The Mixer SDK uses Newtonsoft.Json and WebSocketSharp.dll. If there are duplicate DLL reference errors, you can select one of the DLLs and in the inspector exclude all platforms so that only one version of the DLL is included.
 
-**eTag mismatch**  
-If you see an error like the following: 
-```
-{"id":7,"type":"reply","error":{"code":4005,"message":"Etag mismatch","path":"<value>"}}
-```
-Please create a new issue on this GitHub repo. Etags are managed by the service and the SDK so if there is a mismatch it is most likely not a bug in your code. Also make sure to download the latest mixer.unitypackage from the releases section in this repo.
-
 **Switching Mixer accounts for a Desktop build and don't have the Unity editor**   
 For desktop builds, let's say you have entered a short code for one user, but now you want to use a different user. If you are on a computer with the Unity editor, you can go to the Mixer Editor, the **Advanced** section. You can view the Mixer editor by going to the Unity menu **Mixer** > **Open Mixer Editor**. There is a button labeled **Clear saved login information**. Clicking this button will clear the login information for the previous user.
 
@@ -74,6 +67,13 @@ There is a known issue with Unity, debugging and native code. Mixer uses native 
 If you cannot broadcast from Xbox One, make sure:
 * You are signed in.
 * Your game has a Title ID and Service Configuration that you have access to.
+
+**Video is not showing the right frames**
+If you are broadcasting from Xbox and you see test frames (the astronauts in the living room) this is because your game is not released yet and Xbox Live is blocking the broadcast. If you want to see the frames, you can go to the developer portal and change the embargo settings to allow broadcasting.   
+
+An alternative is to use a capture card instead of the guide to broadcast.  
+
+The most popular workflow though is to work with the test frames. Since the interactive controls show up and the Xbox is usually close enough to see, the video isn't necessary for testing and development.    
 
 **Incidents**    
 If you are noticing something that isn't covered by this guide, it's possible there is a site incident. You can check for incidents here: https://status.mixer.com/. Examples include slow response times for APIs or not being able to broadcast.
