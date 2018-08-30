@@ -109,4 +109,4 @@ If you are shipping your game on Xbox One and want to test your Mixer integratio
 Once you have access, you can read more about the feature [here](https://watchbeam.zendesk.com/hc/en-us/articles/115005120666).
 
 ### Mixer and Xbox One
-If you are shipping a game for Xbox One and doing Mixer, we strongly encourage you to read the [Mixer and Xbox Live](https://github.com/mixer/interactive-unity-plugin/wiki/Mixer-and-Xbox-Live) article. It covers common questions developers run into when trying to develop Mixer integration for an Xbox One game.
+If you are shipping a game for Xbox One and doing Mixer, we strongly encourage you to read the [Mixer and Xbox One](https://github.com/mixer/interactive-unity-plugin/wiki/Mixer-and-Xbox-One) article. It covers common questions developers run into when trying to develop Mixer integration for an Xbox One game.
